@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Louvor IPIG - Demonstração</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --secondary: #64748b;
+            --background: #f8fafc;
+        }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="min-h-screen">
+        <!-- Header -->
+        <header class="bg-white shadow-sm">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-blue-500 p-2 rounded-lg">
+                            <i class="fas fa-music text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-2xl font-bold text-gray-800">Sistema de Louvor IPIG</h1>
+                            <p class="text-gray-600">Sistema completo para gerenciamento do ministério de louvor</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <a href="#login" class="bg-blue-500 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-600 transition">
+                            <i class="fas fa-sign-in-alt mr-2"></i>Entrar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-16">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold mb-4">Sistema Completo de Gerenciamento de Louvor</h2>
+                <p class="text-xl mb-8 max-w-3xl mx-auto">
+                    Gerencie músicas, escalas de domingo, estatísticas, cifras e muito mais com uma plataforma moderna e intuitiva.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#features" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100 transition">
+                        <i class="fas fa-star mr-2"></i>Conheça as Funcionalidades
+                    </a>
+                    <a href="#demo" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-white/10 transition">
+                        <i class="fas fa-play mr-2"></i>Ver Demonstração
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Funcionalidades Principais</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-blue-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-music text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Cadastro de Músicas</h3>
+                        <p class="text-gray-600 mb-4">
+                            Cadastre todas as 228 músicas da pasta e 400 hinos do hinário, com letras, tons, autores e tags.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Busca inteligente</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Filtros por tipo e tom</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>CRUD completo</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-green-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-calendar-alt text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Escalas de Domingo</h3>
+                        <p class="text-gray-600 mb-4">
+                            Crie e gerencie escalas de músicas para cada culto, com suporte a medleys e períodos (manhã/noite).
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Seleção por autocomplete</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Visualização mensal/anual</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Suporte a medleys</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-purple-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-chart-bar text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Estatísticas e Gráficos</h3>
+                        <p class="text-gray-600 mb-4">
+                            Análise completa do uso de músicas, rankings, frequência por tonalidade e distribuição por período.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Top 5 músicas mais tocadas</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Gráficos interativos</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Filtros por período</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-yellow-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-file-alt text-yellow-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Pasta de Cifras</h3>
+                        <p class="text-gray-600 mb-4">
+                            Armazene e gerencie cifras das músicas, com versionamento e marcação de versão principal.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Upload de arquivos</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Controle de versões</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Associação com músicas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-red-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-image text-red-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Geração de Imagens</h3>
+                        <p class="text-gray-600 mb-4">
+                            Crie cards visuais para cada culto com as músicas tocadas, perfeito para compartilhar nas redes sociais.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Design personalizado</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Download em PNG</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Automatizado</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:shadow-lg transition">
+                        <div class="bg-indigo-100 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-users text-indigo-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Permissões e Segurança</h3>
+                        <p class="text-gray-600 mb-4">
+                            Controle de acesso com perfis de admin, usuário e visualizador, usando Supabase Auth e RLS.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Autenticação segura</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>RLS (Row Level Security)</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Perfis personalizáveis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Tecnologias Utilizadas</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-4xl mb-4 text-black">Next.js</div>
+                        <p class="text-gray-600">Framework React com App Router e Server Components</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-4xl mb-4 text-blue-500">TypeScript</div>
+                        <p class="text-gray-600">Tipagem estática para código mais seguro e manutenível</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-4xl mb-4 text-cyan-500">TailwindCSS</div>
+                        <p class="text-gray-600">Estilização utilitária para design responsivo e moderno</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-4xl mb-4 text-green-500">Supabase</div>
+                        <p class="text-gray-600">Backend completo com PostgreSQL, Auth e Storage</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Database Schema -->
+        <section id="demo" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Estrutura do Banco de Dados</h2>
+                <div class="bg-gray-800 text-gray-100 p-6 rounded-xl overflow-x-auto">
+                    <pre class="text-sm">
+<code class="text-green-400">-- Schema principal do sistema
+CREATE TABLE songs (
+  id UUID PRIMARY KEY,
+  number INTEGER NOT NULL,
+  title TEXT NOT NULL,
+  type TEXT CHECK (type IN ('folder', 'hymnal', 'other')),
+  key TEXT,
+  author TEXT,
+  tags TEXT[],
+  created_at TIMESTAMP
+);
+
+CREATE TABLE setlists (
+  id UUID PRIMARY KEY,
+  date DATE NOT NULL,
+  period TEXT CHECK (period IN ('morning', 'evening', 'other')),
+  created_by UUID REFERENCES profiles(id)
+);
+
+CREATE TABLE setlist_items (
+  id UUID PRIMARY KEY,
+  setlist_id UUID REFERENCES setlists(id),
+  song_id UUID REFERENCES songs(id),
+  type TEXT CHECK (type IN ('normal', 'medley')),
+  order INTEGER
+);
+
+-- Views para estatísticas
+CREATE VIEW song_usage_stats AS
+SELECT s.id, s.title, COUNT(si.id) as times_used
+FROM songs s
+LEFT JOIN setlist_items si ON s.id = si.song_id
+GROUP BY s.id, s.title;</code>
+                    </pre>
+                </div>
+                <div class="mt-8 text-center">
+                    <p class="text-gray-600 mb-6">
+                        O schema completo inclui 6 tabelas principais, índices para performance, políticas de RLS e views para estatísticas.
+                    </p>
+                    <a href="db/schema.sql" class="inline-flex items-center bg-blue-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition">
+                        <i class="fas fa-database mr-2"></i>Ver Schema SQL Completo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-6 md:mb-0">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="bg-blue-500 p-2 rounded-lg">
+                                <i class="fas fa-music text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold">Sistema de Louvor IPIG</h3>
+                                <p class="text-gray-400">Ministério de Louvor da Igreja Presbiteriana Independente de Goiânia</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 max-w-md">
+                            Sistema desenvolvido com Next.js, TypeScript, TailwindCSS e Supabase para gerenciamento completo do ministério de louvor.
+                        </p>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <h4 class="text-lg font-bold mb-4">Status do Projeto</h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-end">
+                                <div class="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
+                                <span>Estrutura do projeto: <strong>Completa</strong></span>
+                            </div>
+                            <div class="flex items-center justify-end">
+                                <div class="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
+                                <span>Schema do banco: <strong>Pronto</strong></span>
+                            </div>
+                            <div class="flex items-center justify-end">
+                                <div class="w-3 h-3 bg-yellow-500 rounded-full mr-2"></div>
+                                <span>Componentes UI: <strong>Em desenvolvimento</strong></span>
+                            </div>
+                            <div class="flex items-center justify-end">
+                                <div class="w-3 h-3 bg-blue-500 rounded-full mr-2"></div>
+                                <span>Integração Supabase: <strong>Pendente</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                    <p>© 2024 Sistema de Louvor IPIG. Desenvolvido com ❤️ para o ministério de louvor.</p>
+                    <p class="mt-2">Este é um projeto demonstrativo criado com Next.js + TypeScript + TailwindCSS + Supabase.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
